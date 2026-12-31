@@ -8,3 +8,5 @@ Systems tinkerer building custom embedded hardware, low-level Rust/C++ tools, an
 
 ### Coding Activity
 ![Hackatime Heatmap](https://heatmap.shymike.dev/?id=83421&timezone=Asia/Bangkok)
+### Open Source & Hall of Fame
+- **[fleasion/Fleasion](https://github.com/fleasion/Fleasion)** — Official Hall of Fame contributor; authored the initial Vietnamese (`vi`) localization and built the native Rust `libfleasion_proxy` core + `tokio` async `CONNECT` relay [![fleasion/Fleasion#189](./fleasion-pr-189.svg)](https://github.com/fleasion/Fleasion/pull/189)
